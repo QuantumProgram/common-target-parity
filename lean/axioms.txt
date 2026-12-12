@@ -1,0 +1,22 @@
+Lean 4.24.0
+mathlib f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Command: lake --wfail build
+
+'CommonTargetParity.Synthesis.code_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.Synthesis.implements_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.Synthesis.integral_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.Synthesis.lift_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.Synthesis.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.Synthesis.phase_schedule_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.Synthesis.third_budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.Synthesis.third_protected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.Tour.average_tour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.Tour.code_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.Tour.diagonal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.Tour.pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.Tour.ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.Tour.separated_tour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.fixed_lower_any_wire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.fixed_target_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.fixed_target_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonTargetParity.unrestricted_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
